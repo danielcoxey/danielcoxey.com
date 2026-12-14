@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{--chalk:#F2F4F1;--ink:#17202B;--ink-soft:#4A5562;--pitch:#2E6A4E;--line:#C9D2CA;--card:#EFC02E;
+    --display:"Anybody","Arial Narrow",sans-serif;--body:"Public Sans",system-ui,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--chalk);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+  a:hover{text-decoration-color:var(--pitch)}
+  :focus-visible{outline:3px solid var(--card);outline-offset:3px;border-radius:2px}
+  .wrap{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+  h1{font:900 clamp(2.25rem,7vw,3.5rem)/.95 var(--display);font-stretch:62%;text-transform:uppercase;margin:0 0 16px}
+  h2{font:800 1.2rem/1.2 var(--display);font-stretch:100%;margin:32px 0 8px}
+  .meta{color:var(--ink-soft);margin:0 0 24px}
+  ul{padding-left:1.2em}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:.95rem}
+</style>
+<title>Explainer Factory</title>
+<meta name="description" content="Explainer Factory: a personal tool that uploads the owner's own videos to the owner's own YouTube channels.">
+</head>
+<body>
+<main class="wrap">
+<h1>Explainer Factory</h1>
+<p class="meta">A personal video publishing tool</p>
+<p>Explainer Factory is a private, personal tool run by Daniel Coxey on his own computer. It uploads videos he has made to YouTube channels he owns, and sets their titles, descriptions, thumbnails and other metadata.</p>
+<p>It is not offered to the public. There is no sign-up, no hosted service and no other users. The only Google account that authorizes it is the owner's own.</p>
+<h2>How it uses Google data</h2>
+<p>The app uses the YouTube Data API (YouTube API Services) only to upload and manage the owner's own videos. Read the <a href="privacy.html">privacy policy</a> for details.</p>
+<h2>Contact</h2>
+<p><a href="mailto:drc.dev.acct@gmail.com">drc.dev.acct@gmail.com</a></p>
+<footer><a href="privacy.html">Privacy policy</a> · <a href="https://danielcoxey.com/">danielcoxey.com</a></footer>
+</main>
+</body>
+</html>
